@@ -1,0 +1,46 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.accent { color: #a78bfa; }
+
+.card-img-game {
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  object-fit: cover;
+}
+
+.hero {
+  background-color: #1a1a2e;
+  border-bottom: 1px solid #343a40;
+  padding: 50px 0;
+}
+
+.top-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.top-item img {
+  width: 130px;
+  min-width: 130px;
+  aspect-ratio: 16/7;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.top-rank {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #495057;
+  min-width: 2rem;
+  text-align: center;
+}
+.top-rank.gold { color: #a78bfa; }
+
+@media (max-width: 576px) {
+  .top-item { flex-wrap: wrap; }
+  .top-item img { width: 100%; }
+}
